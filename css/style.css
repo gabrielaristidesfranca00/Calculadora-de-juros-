@@ -1,0 +1,165 @@
+
+/* Configurações gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f1f5f9;
+    color: #1e293b;
+    min-height: 100vh;
+}
+
+/* Cabeçalho */
+.cabecalho {
+    background-color: #1e3a8a;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+.cabecalho h1 {
+    margin-bottom: 10px;
+}
+
+/* Conteúdo principal */
+.container {
+    width: 90%;
+    max-width: 700px;
+    margin: 40px auto;
+}
+
+/* Calculadora */
+.calculadora,
+.resultado,
+.tabela {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+h2 {
+    margin-bottom: 20px;
+    color: #1e3a8a;
+}
+
+/* Campos */
+.campo {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+.campo label {
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.campo input,
+.campo select {
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 16px;
+    outline: none;
+}
+
+.campo input:focus,
+.campo select:focus {
+    border-color: #2563eb;
+}
+
+/* Botões */
+.botoes {
+    display: flex;
+    gap: 12px;
+}
+
+button {
+    flex: 1;
+    padding: 13px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.btn-calcular {
+    background-color: #2563eb;
+    color: white;
+}
+
+.btn-calcular:hover {
+    background-color: #1d4ed8;
+}
+
+.btn-limpar {
+    background-color: #e2e8f0;
+    color: #334155;
+}
+
+.btn-limpar:hover {
+    background-color: #cbd5e1;
+}
+
+/* Resultado */
+.resultado p {
+    margin-bottom: 12px;
+    line-height: 1.6;
+}
+
+.destaque {
+    color: #2563eb;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+/* Tabela */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    padding: 13px;
+    text-align: center;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+th {
+    background-color: #1e3a8a;
+    color: white;
+}
+
+/* Rodapé */
+.rodape {
+    text-align: center;
+    padding: 25px;
+    color: #64748b;
+}
+
+/* Responsividade */
+@media (max-width: 500px) {
+
+    .container {
+        width: 94%;
+    }
+
+    .botoes {
+        flex-direction: column;
+    }
+
+    .calculadora,
+    .resultado,
+    .tabela {
+        padding: 18px;
+    }
+
+}
